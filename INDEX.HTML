@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>6 Etapas del Duelo — en 6 canciones</title>
+  <meta name="description" content="Infografía web sobre las 6 etapas del duelo, contadas con 6 canciones. Diseño limpio, responsive y accesible." />
+
+  <!-- Fuente: puedes cambiarla si lo prefieres -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --bg:#ff0000;
+      --text:#ffffff;
+      --muted:#5e7186;
+      --blue:#ffcc00; /* subtítulos */
+      --blue:#000000; /* barra hero */
+      --yellow:#000000; /* barra superior */
+      --accent:#ffcc00; /* detalles interactivos */
+      --card:#ffffff;
+      --radius:16px;
+      --shadow:0 10px 24px rgba(16, 24, 40, .08);
+    }
+
+    html,body{ height:100%; }
+    body{
+      margin:0; font-family:"Poppins", system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial;
+      color:var(--text); background:var(--bg); line-height:1.6;
+    }
+
+    /* ===== Topbar ===== */
+    .topbar{
+      background:var(--yellow); color:#fff; font-weight:700; letter-spacing:.02em;
+    }
+    .topbar .container{
+      display:flex; align-items:center; justify-content:space-between; gap:1rem;
+      padding:.9rem 1.25rem; max-width:1100px; margin:0 auto;
+    }
+    .brand{ font-weight:800; display:flex; gap:.5rem; align-items:center; }
+    .brand span.logo{ width:12px; height:12px; border-radius:50%; background:#fff; display:inline-block; box-shadow:0 0 0 4px rgba(255,255,255,.25); }
+    nav a{ color:#fff; text-decoration:none; margin-left:1rem; font-weight:800; }
+    nav a:hover{ text-decoration:underline; }
+
+    /* ===== Hero ===== */
+    .hero{
+      background:var(--blue); color:#fff; text-align:center; padding:3.5rem 1.25rem 2.25rem;
+    }
+    .hero h1{ margin:0 auto .5rem; max-width:900px; font-size:clamp(32px, 6vw, 56px); line-height:1.1; font-weight:900; letter-spacing:.02em; }
+    .hero p{ margin:0 auto; max-width:720px; opacity:.92; font-weight:600; font-size:clamp(14px, 2.5vw, 18px) }
+
+    /* ===== Generic layout ===== */
+    .section{ padding:2.5rem 1.25rem; }
+    .container{ max-width:1100px; margin:0 auto; }
+
+    h2{ font-size:clamp(20px, 3.5vw, 28px); margin:0 0 1rem; color:var(--blue); font-weight:700; }
+    h3.step{ font-size:clamp(18px, 3vw, 24px); color:var(--blue); margin:2rem 0 1rem; }
+    p{ font-size:clamp(15px, 2.7vw, 18px); color:var(--text); }
+    .lead{ font-size:clamp(20px, 4vw, 32px); font-weight:600; margin:1.5rem 0; }
+
+    /* ===== Grid with media card ===== */
+    .grid{
+      display:grid; grid-template-columns:1.2fr .8fr; gap:2rem; align-items:start;
+    }
+    .card{
+      background:var(--card); color:#e6edf3; border-radius:var(--radius); padding:1rem; box-shadow:var(--shadow);
+    }
+    .media{
+      background:#0f1720; border-radius:12px; padding:.75rem; display:flex; flex-direction:column; gap:.75rem;
+    }
+    .media .cover{ width:100%; aspect-ratio:1 / 1; border-radius:10px; background:#111; display:block; overflow:hidden; }
+    .media .cover img{ width:100%; height:100%; object-fit:cover; display:block; }
+    .media .meta{ display:flex; flex-direction:column; gap:.25rem; }
+    .media .title{ font-weight:700; }
+    .media .artist{ opacity:.85; font-size:.95rem; }
+    .media .actions{ display:flex; justify-content:space-between; align-items:center; margin-top:.25rem; }
+    .btn{
+      display:inline-flex; align-items:center; gap:.5rem; text-decoration:none; background:#1db954; color:#fff; padding:.5rem .8rem; border-radius:999px; font-weight:700; font-size:.9rem; box-shadow:0 6px 16px rgba(29,185,84,.25);
+    }
+    .btn:hover{ filter:brightness(1.05); }
+    .note{ font-size:.8rem; opacity:.75; }
+
+    /* ===== Footer ===== */
+    footer{ background:var(--blue); color:#fff; padding:1.25rem; text-align:center; }
+    footer a{ color:#fff; font-weight:700; text-decoration:none; }
+    footer a:hover{ text-decoration:underline; }
+
+    /* ===== Responsive ===== */
+    @media (max-width: 900px){
+      .grid{ grid-template-columns:1fr; }
+    }
+  </style>
+</head>
+<body style="background: linear-gradient(to right, #0e4468, #9acbec);">
+</body>
+<body>
+  <!-- Barra superior -->
+  <header class="topbar">
+    <div class="container">
+      <div class="brand" aria-label="Navegación principal">
+        <span class="logo" aria-hidden="true"></span>
+        <span>Proyecto</span>
+      </div>
+      <nav>
+        <a href="#inicio">INICIO</a>
+        <a href="#etapas">6 ETAPAS DEL DUELO</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="inicio" class="hero" role="banner">
+    <h1>6 ETAPAS DEL DUELO</h1>
+    <p>EN 6 CANCIONES</p>
+  </section>
+
+  <!-- Contenido principal -->
+  <main class="section">
+    <div class="container">
+      <h1>INTRODUCCION</h1>
+      <p>El dolor no se supera: se recorre.
+Este es un mapa en seis estaciones. No son líneas rectas ni relojes exactos: son olas
+ que regresan hasta que aprendemos a respirar dentro de ellas.
+
+</p>
+
+      <h2>¿Qué son las etapas del duelo?</h2>
+      <p>
+        Las etapas del duelo, según el modelo de Kübler-Ross, son cinco: negación, ira, negociación, depresión y aceptación. Estas
+         etapas no son lineales ni siguen un orden específico, y pueden variar en intensidad y duración de una persona a otra. 
+      </p>
+
+      <h3 id="etapas" class="step">1.NEGACION</h3>
+
+      <div class="grid">
+        <div>
+          <p>Psicológico: La mente se protege amortiguando la realidad; “esto no está pasando”.</p>
+          <p>Poético: Un vidrio empañado: vemos formas, no certezas. Caminamos entre sombras que aún llevan tu nombre.</p>
+          <p>Filosófico: Negar no es mentir: es respirar mientras acomodamos el mundo nuevo</p>
+          <p> En esta etapa el dolor esta en su punto mas alto, nos hace negarnos a la idea de que algo pueda mejorar, 
+            y solo queremos buscar desesperadamente una solucion, esperanza, o incluso a la persona para solucionar todo, hay muchos significados, 
+            con el que te identifiques tu es el que cuenta.
+
+
+          </p>
+        </div>
+
+        <!-- Tarjeta estilo "reproductor" -->
+        <aside class="card" aria-label="Canción sugerida">
+          <div class="media">
+            <a class="cover" href="https://open.spotify.com/track/6oDxzS4xFZ4w6QbExample" target="_blank" rel="noopener" aria-label="Abrir canción en Spotify">
+              <!-- Reemplaza la imagen por la portada de la canción -->
+              <img src="https://images.unsplash.com/photo-1546443046-ed1ce6ffd1ab?w=1200" alt="Portada de la canción"/>
+            </a>
+            <div class="meta">
+              <div class="title">Maquiavélico</div>
+              <div class="artist">Canserbero</div>
+              <div class="actions">
+                <a class="btn" href="https://open.spotify.com/search/Canserbero%20Maquiav%C3%A9lico" target="_blank" rel="noopener">
+                  <!-- ícono simple de reproducción -->
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+                  Escuchar en Spotify
+                </a>
+                <span class="note">Tarjeta de muestra</span>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+
+     
+
+      <h3 id=¨etapas¨ class="step">2.IRA</h3>
+      <div class="grid">
+        <div>
+          <p> Psicológico: Surgen enojo, frustración y búsqueda de culpables; energía que irrumpe para romper la anestesia.</p>
+      <P>Poético: Relámpagos en la boca del estómago. Quemamos preguntas que no tienen destinatario.</P>
+      <P>Filosófico: La ira confirma que seguimos vivos: la dignidad empuja cuando el sentido falta. </P>
+      <p>En esta etapa sabemos que el dolor se a convertido en resentimiento y que el dolor nos hace pensar y 
+        decir cosas hirientes, esta cancion nos hace pensar que haber dado tanto fue mala idea que nuestro esfuerzo no fue reconocido y 
+        aun asi la otra persona se va, nos deja preguntando cual adios si haber dado tanto y llorado tanto un adios termina no significando nada.
+
+      </p>
+        </div>
+
+       <!-- Tarjeta estilo "reproductor" -->
+        <aside class="card" aria-label="Canción sugerida">
+          <div class="media">
+            <a class="cover" href="https://open.spotify.com/track/6oDxzS4xFZ4w6QbExample" target="" rel="noopener" aria-label="Abrir canción en Spotify">
+              <!-- Reemplaza la imagen por la portada de la canción -->
+              <img src="WhatsApp Image 2025-08-16 at 1.10.45 PM.jpeg" alt="Portada de la canción"/>
+            </a>
+            <div class="meta">
+              <div class="title"> cuál adiós</div>
+              <div class="artist">Banda clave nueva</div>
+              <div class="actions">
+                <a class="btn" href="https://open.spotify.com/intl-es/track/5R9lPFnoJGppR1MsI7vHxy?si=6626112185fb4406" target="_red" rel="noopener">
+                  <!-- ícono simple de reproducción -->
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+                  Escuchar en Spotify
+                </a>
+                <span class="note">Tarjeta de muestra</span>
+               </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+
+       <h3 id="etapas" class="step">3.NEGOCIACION</h3>
+
+      <div class="grid">
+        <div>
+          <p>Psicológico. Intento de pactar: “si hubiera…”, “si hago…”. Fantasías de control ante lo irreversible.</p>
+          <p>Poético. Conversaciones internas donde prometemos puentes a un cielo que no responde.</p>
+          <p>Filosófico. La negociación es la ilusión del poder; un ritual para no sentirnos arrojados al azar.</p>
+          <p>Conversación internas con uno mismo donde te preguntas cómo algo puede ser para ti, sientes esa necesidad de buscar algo afuera,
+             que quiza nunca tendrás, que creíste haber tenido, pero la realidad te golpea y despiertas dándote cuenta que
+              como dice la canción "¿O solo un sueño más que no puedo hacer realidad?"</p>
+        </div>
+
+        <!-- Tarjeta estilo "reproductor" -->
+        <aside class="card" aria-label="Canción sugerida">
+          <div class="media">
+            <a class="cover" href="https://open.spotify.com/track/6oDxzS4xFZ4w6QbExample" target="_blank" rel="noopener" aria-label="Abrir canción en Spotify">
+              <!-- Reemplaza la imagen por la portada de la canción -->
+              <img src="imagen2.jpeg" alt="Portada de la canción"/>
+            </a>
+            <div class="meta">
+              <div class="title">City of stars</div>
+              <div class="artist">Ryan Gosling</div>
+              <div class="actions">
+                <a class="btn" href="https://open.spotify.com/intl-es/track/5BMwpS4iYKR30kq9U9beaT?si=e59d3890f7494e04" target="_blank" rel="noopener">
+                  <!-- ícono simple de reproducción -->
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+                  Escuchar en Spotify
+                </a>
+                <span class="note">Tarjeta de muestra</span>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+
+        <h3 id="etapas" class="step">4.DEPRESION</h3>
+
+      <div class="grid">
+        <div>
+          <p>Psicológico. Vacío, fatiga, pérdida de interés; la realidad pesa.</p>
+          <p>Poético. El mundo sigue, pero para ti se detiene. La “cosa simple” 
+            que lo significaba todo ya no está; buscas un lugar donde confiar tu cansancio.</p>
+          <p>Filosófico. La tristeza es un espejo profundo: no es fallo del espíritu, es conciencia de lo perdido.</p>
+          <p> Cuando te das cuenta que has perdido lo que más amabas "Esa cosa simple" que significaba 
+            todo para ti, para las personas no significa el mundo sigue, pero para ti el mundo se detiene,
+             sintiéndote perdido, en el "Vacío" cuando dice "Me estoy haciendo viejo y necesito algo en que confiar"
+              dónde te preguntas si alguna vez tendrás la oportunidad de volver a estar con esa persona, te sientes solo
+               y sin ánimos, pensamos que las cosas no pueden continuar, que tú mundo se detuvo y ese nadie no está para ti,
+                ¿A dónde vamos cuando ese alguien que era todo se va?</p>
+        </div>
+
+        <!-- Tarjeta estilo "reproductor" -->
+        <aside class="card" aria-label="Canción sugerida">
+          <div class="media">
+            <a class="cover" href="https://open.spotify.com/track/6oDxzS4xFZ4w6QbExample" target="_blank" rel="noopener" aria-label="Abrir canción en Spotify">
+              <!-- Reemplaza la imagen por la portada de la canción -->
+              <img src="IMAGEN3.jpeg" alt="Portada de la canción"/>
+            </a>
+            <div class="meta">
+              <div class="title">Somewhere only we know</div>
+              <div class="artist">Keane</div>
+              <div class="actions">
+                <a class="btn" href="https://open.spotify.com/intl-es/track/0ll8uFnc0nANY35E0Lfxvg?si=c21b7814dbe34e87" target="_blank" rel="noopener">
+                  <!-- ícono simple de reproducción -->
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+                  Escuchar en Spotify
+                </a>
+                <span class="note">Tarjeta de muestra</span>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+
+        <h3 id="etapas" class="step">5. ACEPTACION</h3>
+
+      <div class="grid">
+        <div>
+          <p>Psicológico: Se integra la herida: disminuye la lucha contra lo que es. No es “felicidad”, es paz operativa..</p>
+          <p>Poético: Caminas con tu cicatriz como quien lleva una joya heredada: pesa, pero también cuenta una historia.</p>
+          <p>Filosófico: Aceptar es reconciliarse con lo real; elegir la verdad por encima del deseo.</p>
+          <p>En esta etapa sabes que las cosas no pueden continuar como antes, sin embargo ya no te lastiman, has cambiado y aceptado que el 
+            dolor te transformo, su partida te enseño que siempre toda herida sana y vuelves a tener motivos para seguir, quiza un nuevo trabajo, un viaje,
+            una comida o incluso otra persona.
+          </p>
+        </div>
+
+        <!-- Tarjeta estilo "reproductor" -->
+        <aside class="card" aria-label="Canción sugerida">
+          <div class="media">
+            <a class="cover" href="https://open.spotify.com/track/6oDxzS4xFZ4w6QbExample" target="_blank" rel="noopener" aria-label="Abrir canción en Spotify">
+              <!-- Reemplaza la imagen por la portada de la canción -->
+              <img src="imagen 4.jpeg" alt="Portada de la canción"/>
+            </a>
+            <div class="meta">
+              <div class="title">Heridas que se curan</div>
+              <div class="artist">La Arrolladora banda el limon</div>
+              <div class="actions">
+                <a class="btn" href="https://open.spotify.com/intl-es/track/4AdOMdWTMBsSRpmPznoZwC?si=987a5d53c7014876" target="_blank" rel="noopener">
+                  <!-- ícono simple de reproducción -->
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+                  Escuchar en Spotify
+                </a>
+                <span class="note">Tarjeta de muestra</span>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+
+
+
+
+
+
+
+
+
+
+
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      <small>Visita <a href="https://www.unsitiogenial.es" target="_blank" rel="noopener">www.unsitiogenial.es</a></small>
+    </div>
+  </footer>
+</body>
+</html>
